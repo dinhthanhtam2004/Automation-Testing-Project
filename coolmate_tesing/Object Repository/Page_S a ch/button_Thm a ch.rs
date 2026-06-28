@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Thm a ch</name>
+   <tag></tag>
+   <elementGuidId>59063898-ded4-4b96-b30b-e3c10bac8d5a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>button.btn-edit-addr.btn.btn-primary.btn-more</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@type='button']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>92de5b0e-3dbf-4ae4-8e7f-dfd4e93be73a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn-edit-addr btn btn-primary btn-more</value>
+      <webElementGuid>0fcbd2ca-d453-4a2c-92d5-f0ad2e35508a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>3f2231eb-736c-4cd9-b340-1e74587fc319</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>onclick</name>
+      <type>Main</type>
+      <value>Bizweb.CustomerAddress.toggleNewForm(); return false;</value>
+      <webElementGuid>d592c4cc-dfbc-4173-b139-25924219462a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Thêm địa chỉ</value>
+      <webElementGuid>89175155-d09c-4455-a19e-97f10fb8dedb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[1]/div[@class=&quot;bodywrap&quot;]/section[@class=&quot;address&quot;]/div[@class=&quot;container page_address margin-bottom-20&quot;]/div[@class=&quot;row&quot;]/div[@class=&quot;col-12 col-lg-9&quot;]/p[@class=&quot;btn-row&quot;]/button[@class=&quot;btn-edit-addr btn btn-primary btn-more&quot;]</value>
+      <webElementGuid>ec4c939f-34b6-4969-9c76-75e30d7f64a8</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@type='button']</value>
+      <webElementGuid>34ed82dc-efa3-4f2c-99bf-8271f92eb58b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Địa chỉ của bạn'])[1]/following::button[1]</value>
+      <webElementGuid>393ec6c4-7dbd-48fd-8bee-e564b6e1684c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Đăng xuất'])[1]/following::button[1]</value>
+      <webElementGuid>db30e66d-cf46-4deb-b009-fe83c3067e8b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Thêm địa chỉ mới'])[1]/preceding::button[1]</value>
+      <webElementGuid>a5d18d30-107c-4671-8330-f806a91ea026</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Họ tên*'])[1]/preceding::button[1]</value>
+      <webElementGuid>cab1addb-73c6-49c2-8e79-ca0b0299e814</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Thêm địa chỉ']/parent::*</value>
+      <webElementGuid>f58781f4-86dd-4cfe-a2df-f8696fe7b5f5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//p/button</value>
+      <webElementGuid>15727cc4-418e-43e8-be0a-f4a1573d22e4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = 'Thêm địa chỉ' or . = 'Thêm địa chỉ')]</value>
+      <webElementGuid>fb4bd6f3-bf6e-41cf-922e-f413986d63ce</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

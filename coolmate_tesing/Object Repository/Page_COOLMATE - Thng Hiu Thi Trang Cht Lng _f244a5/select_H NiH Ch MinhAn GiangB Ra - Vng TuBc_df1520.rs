@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_H NiH Ch MinhAn GiangB Ra - Vng TuBc_df1520</name>
+   <tag></tag>
+   <elementGuidId>c2c13830-b282-4cde-9166-fa646c28f370</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='radix-«r3o»']/form/select</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>select</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>17539721-0764-4d52-98a1-0f1a45d7af64</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-hidden</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>9df41fda-2e26-4364-a42f-074ff6688e35</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>-1</value>
+      <webElementGuid>a89f7b48-a5b8-44b7-811b-d0b8fb478895</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Hà NộiHồ Chí MinhAn GiangBà Rịa - Vũng TàuBắc GiangBắc KạnBạc LiêuBắc NinhBến TreBình ĐịnhBình DươngBình PhướcBình ThuậnCà MauCần ThơCao BằngĐà NẵngĐắk LắkĐắk NôngĐiện BiênĐồng NaiĐồng ThápGia LaiHà GiangHà NamHà TĩnhHải DươngHậu GiangHoà BìnhHưng YênKhánh HòaKiên GiangKon TumLai ChâuLâm ĐồngLạng SơnLào CaiLong AnNam ĐịnhNghệ AnNinh BìnhNinh ThuậnPhú ThọPhú YênQuảng BìnhQuảng NamQuảng NgãiQuảng NinhQuảng TrịSóc TrăngSơn LaTây NinhThái BìnhThái NguyênThanh HóaThành phố Hải PhòngThành phố HuếTiền GiangTrà VinhTuyên QuangVĩnh LongVĩnh PhúcYên Bái</value>
+      <webElementGuid>0c5ee438-2c07-40f1-a58e-bb7dd6c509eb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;radix-«r3o»&quot;)/form[@class=&quot;space-y-4&quot;]/select[1]</value>
+      <webElementGuid>07e0a795-6a85-4e44-88bc-f9a886b574ca</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='radix-«r3o»']/form/select</value>
+      <webElementGuid>f2cec949-acf1-4a78-854b-7fc7ec8561b0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Bắc Ninh'])[1]/following::select[1]</value>
+      <webElementGuid>962a9a01-bf74-4ded-be86-a379c5ac0edd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Không có kết quả.'])[1]/following::select[1]</value>
+      <webElementGuid>4f92031a-ba5d-4a3d-ba5d-3567be8daa41</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Chọn quận/huyện'])[1]/preceding::select[1]</value>
+      <webElementGuid>fd75c611-ffda-4335-8880-542074600f00</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Đặt làm địa chỉ mặc định'])[1]/preceding::select[2]</value>
+      <webElementGuid>e48fb79a-d117-4fbf-87de-88a2128fbeb3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//select</value>
+      <webElementGuid>52c04c39-b5ab-47a3-bc3d-394b2ad0f619</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[(text() = 'Hà NộiHồ Chí MinhAn GiangBà Rịa - Vũng TàuBắc GiangBắc KạnBạc LiêuBắc NinhBến TreBình ĐịnhBình DươngBình PhướcBình ThuậnCà MauCần ThơCao BằngĐà NẵngĐắk LắkĐắk NôngĐiện BiênĐồng NaiĐồng ThápGia LaiHà GiangHà NamHà TĩnhHải DươngHậu GiangHoà BìnhHưng YênKhánh HòaKiên GiangKon TumLai ChâuLâm ĐồngLạng SơnLào CaiLong AnNam ĐịnhNghệ AnNinh BìnhNinh ThuậnPhú ThọPhú YênQuảng BìnhQuảng NamQuảng NgãiQuảng NinhQuảng TrịSóc TrăngSơn LaTây NinhThái BìnhThái NguyênThanh HóaThành phố Hải PhòngThành phố HuếTiền GiangTrà VinhTuyên QuangVĩnh LongVĩnh PhúcYên Bái' or . = 'Hà NộiHồ Chí MinhAn GiangBà Rịa - Vũng TàuBắc GiangBắc KạnBạc LiêuBắc NinhBến TreBình ĐịnhBình DươngBình PhướcBình ThuậnCà MauCần ThơCao BằngĐà NẵngĐắk LắkĐắk NôngĐiện BiênĐồng NaiĐồng ThápGia LaiHà GiangHà NamHà TĩnhHải DươngHậu GiangHoà BìnhHưng YênKhánh HòaKiên GiangKon TumLai ChâuLâm ĐồngLạng SơnLào CaiLong AnNam ĐịnhNghệ AnNinh BìnhNinh ThuậnPhú ThọPhú YênQuảng BìnhQuảng NamQuảng NgãiQuảng NinhQuảng TrịSóc TrăngSơn LaTây NinhThái BìnhThái NguyênThanh HóaThành phố Hải PhòngThành phố HuếTiền GiangTrà VinhTuyên QuangVĩnh LongVĩnh PhúcYên Bái')]</value>
+      <webElementGuid>1760467a-f635-447d-b89c-77521186f6b4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Bến Tre'])[1]/following::select[1]</value>
+      <webElementGuid>001edc28-2bd9-4a61-ae0f-762dfdaf4b08</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

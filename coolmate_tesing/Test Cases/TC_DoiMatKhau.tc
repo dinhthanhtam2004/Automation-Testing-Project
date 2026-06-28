@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_DoiMatKhau</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f4fbf9cf-a3e9-4531-a39b-696a5db25268</testCaseGuid>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>bd9aa1e4-22bc-4643-a623-2c0425551ea7</id>
+      <masked>false</masked>
+      <name>sdt</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>92235d63-bf90-43ab-b7b1-0f34eef5f4d6</id>
+      <masked>false</masked>
+      <name>matkhau</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>ee1331be-a725-4a42-a319-086b6787bd42</id>
+      <masked>false</masked>
+      <name>matkhaucu</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>53e7c856-49fc-4caa-80d6-a6c26438aaa1</id>
+      <masked>false</masked>
+      <name>matkhaumoi</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>d38b5c66-d30f-4505-a99d-2981f7041e73</id>
+      <masked>false</masked>
+      <name>nhaplaimatkhaumoi</name>
+   </variable>
+</TestCaseEntity>

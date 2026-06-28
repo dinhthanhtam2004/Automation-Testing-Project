@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>label_t lm a ch mc nh</name>
+   <tag></tag>
+   <elementGuidId>53397c75-e6a9-4edc-9ddf-0d7ad9b307dd</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='radix-«r3o»']/form/div[6]/label</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>label</value>
+      <webElementGuid>34bd23a9-d3b2-44b5-bcec-1541848979db</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>for</name>
+      <type>Main</type>
+      <value>«r41»</value>
+      <webElementGuid>bf28984e-fd0a-478b-9726-eb360289e8a8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ml-2 font-sans text-sm font-normal leading-[15px] text-neutral-500 disabled:text-neutral-300 peer-enabled:cursor-pointer peer-disabled:cursor-not-allowed peer-disabled:opacity-70 md:text-base</value>
+      <webElementGuid>4aba9cb2-80db-47b1-bf3c-3864470f81bb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Đặt làm địa chỉ mặc định</value>
+      <webElementGuid>04dd54d1-f03e-483a-827f-841a9d0b269f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;radix-«r3o»&quot;)/form[@class=&quot;space-y-4&quot;]/div[@class=&quot;flex items-center&quot;]/label[@class=&quot;ml-2 font-sans text-sm font-normal leading-[15px] text-neutral-500 disabled:text-neutral-300 peer-enabled:cursor-pointer peer-disabled:cursor-not-allowed peer-disabled:opacity-70 md:text-base&quot;]</value>
+      <webElementGuid>06a08f0f-45c1-46ee-8270-4f67df4d2243</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='radix-«r3o»']/form/div[6]/label</value>
+      <webElementGuid>871aaaa0-280c-42a6-a215-3dbb5976a2d9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Xã Lộc Thuận'])[1]/following::label[1]</value>
+      <webElementGuid>2c425a7a-990d-4542-8d1d-5c81035367cf</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Huyện Bình Đại'])[1]/following::label[1]</value>
+      <webElementGuid>da524e24-e07a-42ac-8e67-7b03a9720d22</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Đóng'])[1]/preceding::label[1]</value>
+      <webElementGuid>5b2ffcef-68c7-4314-b538-8ea74fbcf953</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Lưu'])[1]/preceding::label[1]</value>
+      <webElementGuid>38ab9234-d06e-4aa4-8beb-3fe69949534d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Đặt làm địa chỉ mặc định']/parent::*</value>
+      <webElementGuid>74d4d913-add3-4ac5-b436-f82e689578f6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[6]/label</value>
+      <webElementGuid>7d4abc5d-5d4f-4b7e-a536-9923442ebd7b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//label[(text() = 'Đặt làm địa chỉ mặc định' or . = 'Đặt làm địa chỉ mặc định')]</value>
+      <webElementGuid>7d60e9ab-b1da-42b1-9b64-cf16a0528724</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

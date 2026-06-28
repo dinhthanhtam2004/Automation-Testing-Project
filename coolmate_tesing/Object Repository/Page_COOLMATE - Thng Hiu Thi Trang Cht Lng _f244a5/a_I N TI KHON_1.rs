@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_I N TI KHON_1</name>
+   <tag></tag>
+   <elementGuidId>bd545006-a24d-4d7e-a1c4-1e4c3ae2b8e5</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='radix-«rn»']/div/a</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>a.bottom-0.left-0.mt-4.flex.h-16.w-full.items-center.justify-center.bg-primary.text-light</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>4a1052f0-694e-439f-9ac5-bb03bd92410b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>bottom-0 left-0 mt-4 flex h-16 w-full items-center justify-center bg-primary text-light</value>
+      <webElementGuid>dfa860a5-3c36-4e47-894c-54181bea15eb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/account/info</value>
+      <webElementGuid>e680700e-bc0e-4def-b591-05fa4be99382</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>ĐI ĐẾN TÀI KHOẢN</value>
+      <webElementGuid>610da704-723b-42cd-aee3-7d2df660222a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;radix-«rn»&quot;)/div[@class=&quot;flex h-full flex-col justify-between&quot;]/a[@class=&quot;bottom-0 left-0 mt-4 flex h-16 w-full items-center justify-center bg-primary text-light&quot;]</value>
+      <webElementGuid>264659d0-77a6-43d3-92b6-4ffc23099103</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='radix-«rn»']/div/a</value>
+      <webElementGuid>3f9803b3-5bd3-4fc1-b80d-a23df7518d78</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:link</name>
+      <type>Main</type>
+      <value>//a[contains(text(),'ĐI ĐẾN TÀI KHOẢN')]</value>
+      <webElementGuid>6ae50ab0-a94b-431b-940e-8b7c1d635752</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Happy Friday'])[1]/following::a[7]</value>
+      <webElementGuid>b58f48f0-15e2-4629-8529-48183efd34b8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tìm hiểu thêm'])[1]/following::a[7]</value>
+      <webElementGuid>b6e1d9b4-c332-46e3-9a8d-241456b17369</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='ĐI ĐẾN TÀI KHOẢN']/parent::*</value>
+      <webElementGuid>05cc5d54-f7cd-4d3d-8482-bbe8209805cb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>(//a[contains(@href, '/account/info')])[3]</value>
+      <webElementGuid>d2823c41-a9d2-4b42-b80f-35686b755603</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[6]/div/a</value>
+      <webElementGuid>809dfc25-6120-43f3-93eb-a802ad9802d5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/account/info' and (text() = 'ĐI ĐẾN TÀI KHOẢN' or . = 'ĐI ĐẾN TÀI KHOẢN')]</value>
+      <webElementGuid>180cde69-a4a6-4715-bfbf-a508906955c9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='radix-«r14»']/div/a</value>
+      <webElementGuid>fbe9c803-df3a-4a13-8089-c787b05c194a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

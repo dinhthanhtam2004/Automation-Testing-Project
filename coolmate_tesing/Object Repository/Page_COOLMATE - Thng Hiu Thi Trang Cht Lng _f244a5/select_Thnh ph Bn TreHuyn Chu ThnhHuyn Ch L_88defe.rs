@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_Thnh ph Bn TreHuyn Chu ThnhHuyn Ch L_88defe</name>
+   <tag></tag>
+   <elementGuidId>117e1b35-05cf-4772-b7e5-5f6700125e49</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='radix-«r3o»']/form/select[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>select:nth-of-type(2)</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>3a0bcb89-2f92-400f-9aa6-7a7f523f3b16</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-hidden</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>02dd980c-5aaf-437d-ab62-d34e833acf12</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>-1</value>
+      <webElementGuid>10242763-7c1e-4b5c-ae9e-76089edf494d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Thành phố Bến TreHuyện Châu ThànhHuyện Chợ LáchHuyện Mỏ Cày BắcHuyện Mỏ Cày NamHuyện Giồng TrômHuyện Bình ĐạiHuyện Ba TriHuyện Thạnh Phú</value>
+      <webElementGuid>aec4a2c6-64b3-43bb-9234-b3fe4358ec49</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;radix-«r3o»&quot;)/form[@class=&quot;space-y-4&quot;]/select[2]</value>
+      <webElementGuid>f4050a83-c1b0-484a-9526-2839e270f454</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='radix-«r3o»']/form/select[2]</value>
+      <webElementGuid>fa55831b-c312-4811-8f3a-c5ba76aa800e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Huyện Bình Đại'])[1]/following::select[1]</value>
+      <webElementGuid>e3ec602b-b395-412c-a038-6ecb1ec1cefa</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Bến Tre'])[1]/following::select[2]</value>
+      <webElementGuid>ef7fbc11-db39-4a3a-aafb-d63a66bfc302</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Chọn phường/xã'])[1]/preceding::select[1]</value>
+      <webElementGuid>40843d01-6fff-4a92-bbe6-64395a947418</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Đặt làm địa chỉ mặc định'])[1]/preceding::select[2]</value>
+      <webElementGuid>290611af-0ad5-4d83-9a1d-13ee9ff48b5e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//select[2]</value>
+      <webElementGuid>f84979f9-10d8-4615-89f4-3035d70b4566</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[(text() = 'Thành phố Bến TreHuyện Châu ThànhHuyện Chợ LáchHuyện Mỏ Cày BắcHuyện Mỏ Cày NamHuyện Giồng TrômHuyện Bình ĐạiHuyện Ba TriHuyện Thạnh Phú' or . = 'Thành phố Bến TreHuyện Châu ThànhHuyện Chợ LáchHuyện Mỏ Cày BắcHuyện Mỏ Cày NamHuyện Giồng TrômHuyện Bình ĐạiHuyện Ba TriHuyện Thạnh Phú')]</value>
+      <webElementGuid>43c43d5d-6d15-4241-a1c9-b5462c60abca</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
